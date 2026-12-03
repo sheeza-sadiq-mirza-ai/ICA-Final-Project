@@ -1,4 +1,4 @@
-year,date,market,commodity,food_price,wage_price,diesel_price,%_wage/food,purchasing_power_units
+year,date,market,commodity,food_price,wage_price,diesel_price,%_food/wage,purchasing_power_units
 2020,2020-01-15,Quetta,"Rice (basmati, broken)",109.92,997.0,127.69,11.03,9.07
 2020,2020-01-15,Quetta,Rice (coarse),81.98,997.0,127.69,8.22,12.16
 2020,2020-01-15,Quetta,Wheat,48.63,997.0,127.69,4.88,20.5
