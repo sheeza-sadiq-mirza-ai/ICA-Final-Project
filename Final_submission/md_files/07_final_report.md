@@ -1,6 +1,6 @@
 # Final Report: Wages, Diesel, and Food Prices: Real Food Purchasing Power Across Five Pakistani Cities (2020–2025)
 
-**Team:** [101444-4]  
+**Team:** 101444-4  
 **Course:** Introduction to Computer Applications  
 **Dataset:** Official monthly retail food prices from the Pakistan Bureau of Statistics (PBS), standardized by the UN World Food Programme (WFP) and published on the Humanitarian Data Exchange (HDX)  
 **Status:** Final report; results describe five urban cities from 2020 to 2025 and show association, not causation.
@@ -47,7 +47,7 @@ Our analysis uses descriptive and diagnostic methods (pivot tables, grouped bar 
 - **Wheat flour:** Affordability dropped sharply in every city during the 2023 inflation peak and partly recovered by 2025, but no city returned to its 2020 level. Lahore remained highest in absolute terms (19.05 kg/day).
 - **Milk:** Affordability declined steadily over the six years with no broad recovery after 2023, except in Quetta, which dipped in 2023 and then rebounded past Karachi by 2025. Peshawar and Multan ended with the lowest affordability.
 
-*Figures 1–4 (insert from notebook): wheat flour and milk purchasing power, 2020 vs. 2025 (grouped bars) and 2020–2025 trends (lines).*
+*See Charts 1A–2B in `ICA_Team_project_Sheeza Sadiq Mirza, Nameera, Khizra Ahmed, Sheraz Ali Khan.ipynb` and the final PDF report: wheat flour and milk purchasing power, 2020 vs. 2025 (grouped bars) and 2020–2025 trends (lines).*
 
 ### 2. Staples and Proteins & Dairy rose at nearly the same pace
 | Food Category | Commodity | 2020 Mean (PKR) | 2025 Mean (PKR) | % Price Increase |
@@ -64,7 +64,7 @@ Our analysis uses descriptive and diagnostic methods (pivot tables, grouped bar 
 - Within Staples, both rice varieties rose by +125.9% to +151.5%, while wheat flour rose by +79.9%, likely cushioned by domestic wheat and flour price controls.
 - Proteins & Dairy cost much more per unit in rupees (208.25 to 419.56 PKR in 2025 versus 91.30 PKR for wheat flour). When both groups double in price, low-income families are more likely to cut back on milk, eggs, and poultry first.
 
-*Figure 5 (insert from notebook): retail price growth, Staples vs. Proteins & Dairy.*
+*See Chart 3 in `ICA_Team_project_Sheeza Sadiq Mirza, Nameera, Khizra Ahmed, Sheraz Ali Khan.ipynb` and the final PDF report: retail price growth, Staples vs. Proteins & Dairy.*
 
 ### 3. Diesel prices correlate strongly with food prices
 | Food Commodity | Correlation with Diesel Price (r) |
@@ -79,7 +79,7 @@ Our analysis uses descriptive and diagnostic methods (pivot tables, grouped bar 
 
 Across all 360 city-months (5 cities × 72 months), the scatter plot shows higher diesel prices (80.46 to 321.23 PKR/L) co-occurring with higher average retail food prices, with observations clustering in a lower-diesel band (about 80–150 PKR/L) and a higher-diesel band (about 225–321 PKR/L).
 
-*Figures 6–7 (insert from notebook): diesel correlation ranking and average food price vs. diesel price with trendline.*
+*See Charts 4–5 in `ICA_Team_project_Sheeza Sadiq Mirza, Nameera, Khizra Ahmed, Sheraz Ali Khan.ipynb` and the final PDF report: diesel correlation ranking and average food price vs. diesel price with trendline.*
 
 ## Interpretation
 Measuring food in purchasing power rather than rupees shows the human impact of inflation: a day's unskilled wage buys less wheat flour and much less milk than it did in 2020. Milk and other protein and dairy items fell furthest out of reach, and Multan and Peshawar were hit hardest. Strong correlations between diesel and food prices are consistent with food supply chains that rely on road transport, diesel-powered machinery, and backup mill generators. However, correlation does not prove causation. Policy changes, subsidies, weather, and exchange rates could also matter, but they were not measured in this analysis.
@@ -117,4 +117,4 @@ From 2020 to 2025, urban daily-wage workers in Karachi, Lahore, Multan, Peshawar
 - **Khizra Ahmed (35982):** story lead — report narrative, poster design, prescriptive recommendations, and documentation
 - **Sheraz Ali Khan (36083):** story lead — report narrative, poster design, prescriptive recommendations, and documentation
 
-All members reviewed the final report and can explain the analysis. Generative AI use is disclosed in `05_GenAI_Use_and_Verification_Log.md`.
+All members reviewed the final report and can explain the analysis. Generative AI use is disclosed in `05_genai_use_log.md`.
