@@ -1,7 +1,7 @@
 # Project Charter
 
 ## Team and project
-- **Team ID:** [101444-4]
+- **Team ID:** 101444-4
 - **Project title:** Wages, Diesel, and Food Prices: Real Food Purchasing Power Across Five Pakistani Cities (2020–2025)
 - **Team members:** Sheeza Sadiq Mirza (36801, Group Lead & Data Lead); Nameera (36155, Analysis Lead); Khizra Ahmed (35982, Story Lead); Sheraz Ali Khan (36083, Story Lead)
 - **Course:** Introduction to Computer Applications
@@ -32,7 +32,7 @@ Urban daily-wage workers in Pakistan buy almost all of their food from retail ma
 **Excluded:** a formal train/test forecasting model or regression-based prediction (retail food prices are shaped by unmodeled shocks such as wheat support prices, subsidies, trade bans, floods, and PKR/USD volatility), causal claims, rural and small-town areas, non-food living costs (rent, utilities, healthcare), and USD-based analysis (all values kept in PKR).
 
 ## Deliverables
-- Reproducible Jupyter notebook (`draft_final_project_1.5.ipynb`)
+- Reproducible Jupyter notebook (`ICA_Team_project_Sheeza Sadiq Mirza, Nameera, Khizra Ahmed, Sheraz Ali Khan.ipynb`)
 - Cleaned datasets (`Cleaned_data_pre_purchasing_power.csv`, `Purchasing_power.csv`)
 - Filled project documentation (data dictionary, source notes, and quality log)
 - Final report and poster
