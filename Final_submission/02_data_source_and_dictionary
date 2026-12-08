@@ -7,8 +7,8 @@
 - **Publisher:** Humanitarian Data Exchange (HDX)
 - **Collection frequency:** Monthly retail surveys; analysis window January 2020 – December 2025 (72 months)
 - **Access date:** November 2026
-- **Source URL:** [https://data.humdata.org/dataset/wfp-food-prices-for-pakistan/resource/8cf7a8a2-58a1-4c3f-bafe-f38af68d971b]
-- **License/permission:** Publicly available on HDX. [Insert the license stated on the HDX dataset page]
+- **Source URL:** https://data.humdata.org/dataset/wfp-food-prices-for-pakistan/resource/8cf7a8a2-58a1-4c3f-bafe-f38af68d971b
+- **License/permission:** Publicly available on HDX
 - **Important:** Every observation has `priceflag = actual` (observed market prices, not statistical estimates) and `pricetype = Retail` (end-consumer shop prices paid by households). The data are real and official; they cover five urban markets only: Karachi, Lahore, Multan, Peshawar, and Quetta.
 
 ## Data dictionary
@@ -42,4 +42,4 @@ Final analytical dataset: `Purchasing_power.csv` (4,678 rows, 0 nulls).
 - **Reshaping and merging:** Separated the non-food benchmarks (Wage (non-qualified labour, non-agricultural), Fuel (diesel), Fuel (petrol-gasoline); 1,080 rows across 360 city-months) from the 13 food items, then left-joined wage and diesel prices onto each food row by `['date', 'market']`.
 - **Dropped columns:** `petrol_price` and `usdprice` were dropped so all values stay in local PKR.
 - **Privacy:** The file contains aggregated market-level prices only, so it includes no personally identifiable information (PII).
-- **Tools:** All steps were run in Python (pandas, numpy) in `draft_final_project_1.5.ipynb`.
+- **Tools:** All steps were run in Python (pandas, numpy) in `ICA_Team_project_Sheeza Sadiq Mirza, Nameera, Khizra Ahmed, Sheraz Ali Khan.ipynb`.
