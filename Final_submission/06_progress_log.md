@@ -1,11 +1,11 @@
-# Weekly Progress Log
+# Progress Log
 
 ## Meeting record
-- **Team:** [Insert Team ID]
-- **Week:** [Insert week number]
-- **Meeting date:** [Insert date]
+- **Team:** 101444-4
+- **Week:** 3
+- **Meeting date:** December 6, 2026
 - **Attendees:** Sheeza, Nameera, Khizra, Sheraz
-- **Duration:** [Insert minutes]
+- **Duration:** 45 minutes
 
 ### Completed since last meeting
 - Confirmed the research question, three sub-questions, and scope (five cities, 2020–2025).
@@ -22,14 +22,14 @@
 ### Tasks
 | Task | Owner | Due | Status |
 |---|---|---|---|
-| Verify cleaning steps and merged dataset | Sheeza | [Insert date] | [Status] |
-| Produce purchasing-power and correlation charts | Nameera | [Insert date] | [Status] |
-| Draft report narrative and limitations section | Khizra | [Insert date] | [Status] |
-| Draft recommendations and poster | Sheraz | [Insert date] | [Status] |
-| Check milestone completeness | Sheeza | [Insert date] | [Status] |
+| Verify cleaning steps and merged dataset | Sheeza | Dec 2, 2026 | Completed |
+| Produce purchasing-power and correlation charts | Nameera | Dec 4, 2026 | Completed |
+| Draft report narrative and limitations section | Sheraz | Dec 4, 2026 | Completed |
+| Draft recommendations and poster | Khizra | Dec 5, 2026 | Completed |
+| Check milestone completeness | Nameera | Dec 7, 2026 | Completed |
 
 ### Blockers / help needed
-[Insert blockers, or "No blocker."]
+No blockers. All deliverables have been cross-checked against the final CSVs and notebook.
 
 ### Next meeting
-[Insert date]
+Final Submission & Presentation (8th December 2026)
