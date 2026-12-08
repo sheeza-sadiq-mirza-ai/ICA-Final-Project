@@ -14,13 +14,17 @@ How have retail food prices and real food purchasing power diverged across Karac
 - `03_data_quality_log.md` — checks performed and outcomes
 - `04_analysis_plan.md` — planned analysis and interpretation cautions
 - `05_genai_use_log.md` — GenAI disclosure and verification record
-- `06_weekly_progress_log.md` — weekly meeting update
+- `06_weekly_progress_log.md` — meeting update
 - `07_final_report.md` — findings, recommendations, and limitations
 - `08_presentation_plan.md` — short presentation outline
+- `ICA Team Project Report - Sheeza Sadiq Mirza, Nameera, Khizra Ahmed, Sheraz Ali Khan.pdf` — final formatted report
+- `Poster_Wages_Diesel_Food_Prices-3.pdf` — final project poster
+- `wfp_food_prices_pak.csv` — raw WFP/PBS price file (14,430 rows)
+- `Cleaned_data_pre_purchasing_power.csv` — filtered to 2020–2025 (5,758 rows)
+- `ICA_Team_project_Sheeza Sadiq Mirza, Nameera, Khizra Ahmed, Sheraz Ali Khan.ipynb` — final notebook with all cleaning, analysis, and charts
 - `wfp_food_prices_pak.csv` — raw WFP/PBS price file (14,430 rows)
 - `Cleaned_data_pre_purchasing_power.csv` — filtered to 2020–2025 (5,758 rows)
 - `Purchasing_power.csv` — final analytical dataset (4,678 rows)
-- `draft_final_project_1.5.ipynb` — notebook with all cleaning, analysis, and charts
 
 ## Important
-The findings show association between food prices, wages, and diesel prices in five urban cities, not causation, and they should not be generalized to rural areas or all of Pakistan. The exact HDX URL, license/terms, access date (November 2026), and every transformation are documented in `02_data_source_and_dictionary.md` and `03_data_quality_log.md`. Replace any `[Insert ...]` placeholders with your own verified details before submitting.
+The findings show an association between food prices, wages, and diesel prices in five urban cities, not causation, and they should not be generalized to rural areas or all of Pakistan. The exact HDX URL, license/terms, access date (November 2026), and every transformation are documented in `02_data_source_and_dictionary.md` and `03_data_quality_log.md`.
