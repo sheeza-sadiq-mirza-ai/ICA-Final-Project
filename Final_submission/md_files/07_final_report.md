@@ -112,7 +112,7 @@ Measuring food in purchasing power rather than rupees shows the human impact of 
 From 2020 to 2025, urban daily-wage workers in Karachi, Lahore, Multan, Peshawar, and Quetta lost real food purchasing power for both wheat flour and milk. Staples (+119.1% average) and Proteins & Dairy (+120.3% average) more than doubled in price, with Multan seeing the sharpest drop and Peshawar ending 2025 with the lowest milk affordability. Diesel prices moved closely with food prices (r = 0.736 to 0.933). Tracking real purchasing power, rather than nominal wages or prices alone, shows policymakers where low-income urban households need the most support.
 
 ## Team contribution statement
-- **Sheeza Sadiq Mirza (36801):** group lead and data lead — project coordination, milestone tracking, final verification, data ingestion, quality auditing, cleaning, and merging
+- **Sheeza Sadiq Mirza (368081):** group lead and data lead — project coordination, milestone tracking, final verification, data ingestion, quality auditing, cleaning, and merging
 - **Nameera (36155):** analysis lead — feature engineering, statistical aggregation, correlation analysis, and visualization
 - **Khizra Ahmed (35982):** story lead — report narrative, poster design, prescriptive recommendations, and documentation
 - **Sheraz Ali Khan (36083):** story lead — report narrative, poster design, prescriptive recommendations, and documentation
