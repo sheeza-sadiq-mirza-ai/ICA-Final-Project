@@ -3,7 +3,7 @@
 ## Team and project
 - **Team ID:** 101444-4
 - **Project title:** Wages, Diesel, and Food Prices: Real Food Purchasing Power Across Five Pakistani Cities (2020–2025)
-- **Team members:** Sheeza Sadiq Mirza (36801, Group Lead & Data Lead); Nameera (36155, Analysis Lead); Khizra Ahmed (35982, Story Lead); Sheraz Ali Khan (36083, Story Lead)
+- **Team members:** Sheeza Sadiq Mirza (36081, Group Lead & Data Lead); Nameera (36155, Analysis Lead); Khizra Ahmed (35982, Story Lead); Sheraz Ali Khan (36083, Story Lead)
 - **Course:** Introduction to Computer Applications
 - **Status:** Draft report completed; all data are real, official PBS monthly retail survey data standardized by WFP (via HDX).
 
