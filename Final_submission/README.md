@@ -1,7 +1,7 @@
 # Student Project Kit
 **Project:** Wages, Diesel, and Food Prices: Real Food Purchasing Power Across Five Pakistani Cities (2020–2025)  
 **Course:** Introduction to Computer Applications  
-**Team:** Sheeza Sadiq Mirza (36801), Nameera (36155), Khizra Ahmed (35982), Sheraz Ali Khan (36083)  
+**Team:** Sheeza Sadiq Mirza (36081), Nameera (36155), Khizra Ahmed (35982), Sheraz Ali Khan (36083)  
 **Data status:** Real, official monthly retail price data from the Pakistan Bureau of Statistics (PBS), standardized by the UN World Food Programme (WFP) and published on the Humanitarian Data Exchange (HDX). Results cover five urban cities only.  
 **Purpose:** Collects the project documents for our analysis of how daily-wage purchasing power and diesel prices relate to retail food prices from 2020 to 2025.
 
