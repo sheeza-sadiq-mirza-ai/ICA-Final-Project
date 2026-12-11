@@ -1,7 +1,7 @@
 # Poster Presentation Plan (5 minutes)
 
-**Format:** Live A2 poster walkthrough (`Poster_Wages_Diesel_Food_Prices-3.pdf`)  
-**Team:** Sheeza Sadiq Mirza (36801), Nameera (36155), Khizra Ahmed (35982), Sheraz Ali Khan (36083)
+**Format:** Live poster walkthrough (`POSTER_ICA_Team_project_Sheeza Sadiq Mirza, Nameera,  Khizra Ahmed, Sheraz Ali Khan.pdf`)  
+**Team:** Sheeza Sadiq Mirza (36081), Nameera (36155), Khizra Ahmed (35982), Sheraz Ali Khan (36083)
 
 ## Part 1 (0:00–1:00) — Main Question & Scope (Poster Section 1)
 **Headline:** Wages, Diesel, and Food Prices: Real Food Purchasing Power Across Five Pakistani Cities (2020–2025)  
