@@ -19,7 +19,7 @@ How have retail food prices and real food purchasing power diverged across Karac
 - `07_final_report.md` — findings, recommendations, and limitations
 - `08_presentation_plan.md` — short presentation outline
 - `ICA Team Project Report - Sheeza Sadiq Mirza, Nameera, Khizra Ahmed, Sheraz Ali Khan.pdf` — final formatted report
-- `Poster_Wages_Diesel_Food_Prices-3.pdf` — final project poster
+- `/POSTER_ICA_Team_project_Sheeza Sadiq Mirza, Nameera, Khizra Ahmed, Sheraz Ali Khan.pdf` — final project poster
 - `wfp_food_prices_pak.csv` — raw WFP/PBS price file (14,430 rows)
 - `Cleaned_data_pre_purchasing_power.csv` — filtered to 2020–2025 (5,758 rows)
 - `ICA_Team_project_Sheeza Sadiq Mirza, Nameera, Khizra Ahmed, Sheraz Ali Khan.ipynb` — final notebook with all cleaning, analysis, and charts
